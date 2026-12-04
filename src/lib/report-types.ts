@@ -47,6 +47,7 @@ export interface ReportData {
   soilCollected: boolean;
   coverPhoto: string | null;
   signature: string | null;
+  siteDrawing: string | null;
   hazards: Hazard[];
   dustWipes: DustWipe[];
   labPdf: ArrayBuffer | null;

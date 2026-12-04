@@ -453,6 +453,9 @@ export async function buildReport(d: ReportData): Promise<Uint8Array> {
     }
   }
 
+  // Site drawing follows the dust wipe results, matching the sample report.
+  if (d.siteDrawing) await embedImagePage(d.siteDrawing);
+
   // ---------- Appendix C
   divider(["Appendix C", "Certifications"]);
   for (const f of d.certFiles) {
